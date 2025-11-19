@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="utf-8">
+        <title>Decentralized Voting System</title>
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+        <meta content="" name="keywords">
+        <meta content="" name="description">
+
+        <!-- Google Web Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700&family=Rubik:wght@400;500&display=swap" rel="stylesheet"> 
+
+        <!-- Icon Font Stylesheet -->
+        <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"/>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+        <!-- Libraries Stylesheet -->
+        <link href="../static/lib/animate/animate.min.css" rel="stylesheet">
+        <link href="../static/lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+        <link href="../static/lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+
+
+        <!-- Customized Bootstrap Stylesheet -->
+        <link href="../static/css/bootstrap.min.css" rel="stylesheet">
+
+        <!-- Template Stylesheet -->
+        <link href="../static/css/style.css" rel="stylesheet">
+        <style>
+            .blog-item {
+                display: flex;
+                flex-direction: column;
+                height: 100%;
+                border-radius: 8px;
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            }
+
+            .blog-img {
+                position: relative;
+                overflow: hidden;
+                height: 250px; /* Fixed height for image */
+                border-radius: 8px;
+            }
+
+            .blog-img img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+
+            .blog-content {
+                flex: 1;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                padding: 20px;
+            }
+
+            .blog-content h5 {
+                font-size: 18px;
+                font-weight: 600;
+                margin-bottom: 20px;
+            }
+
+            .blog-content p {
+                font-size: 15px;
+                line-height: 1.6;
+                margin-bottom: 20px;
+            }
+
+            .blog-info {
+                position: absolute;
+                bottom: 10px;
+                left: 10px;
+                color: #fff;
+                background-color: rgba(0, 0, 0, 0.5);
+                padding: 5px 10px;
+                border-radius: 5px;
+            }
+
+            .blog-info span {
+                margin-right: 10px;
+            }
+
+            .d-flex {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+
+            .blog-item .btn {
+                background-color: #f1f1f1;
+                color: #333;
+                border-radius: 30px;
+                text-transform: uppercase;
+                padding: 8px 20px;
+                font-weight: bold;
+                font-size: 14px;
+            }
+        </style>
+    </head>
+
+    <body>
+
+        <!-- Navbar & Hero Start -->
+        <div class="container-fluid p-0">
+            <nav class="navbar navbar-expand-lg navbar-light bg-transparent px-4 px-lg-5 py-3 py-lg-0">
+                <a href="index.html" class="navbar-brand p-0">
+                    <h1 class="display-6 text-primary m-0"><i class="fas fa-shield-alt me-3"></i>Decentralized Voting System</h1>
+                    <!-- <img src="img/logo.png" alt="Logo"> -->
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+                    <span class="fa fa-bars"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarCollapse">
+                    <div class="navbar-nav ms-auto py-0">
+                        <a href="{{ url_for('home') }}" class="nav-item nav-link ">Home</a>
+                        <a href="{{ url_for('about') }}" class="nav-item nav-link active">About</a>
+                        <a href="/admin" class="nav-item nav-link">Go to Admin</a>
+                        <a href="{{ url_for('register') }}" class="nav-item nav-link">Voter Register</a>
+                        <a href="{{ url_for('login1') }}" class="nav-item nav-link">Voter Login</a>
+            
+                    </div>
+
+                </div>
+            </nav>
+        </div>
+        <!-- Navbar & Hero End -->
+
+
+         <!-- Header Start -->
+         <div class="container-fluid bg-breadcrumb">
+            <ul class="breadcrumb-animation">
+                <li></li>
+                <li></li>
+                <li></li>
+                <li></li>
+                <li></li>
+                <li></li>
+                <li></li>
+                <li></li>
+                <li></li>
+                <li></li>
+            </ul>
+        </div>
+        <!-- Header End -->
+
+
+        <!-- About Start -->
+<div class="container-fluid overflow-hidden py-1 mt-5">
+    <div class="container py-1">
+        <div class="row g-5">
+            <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
+                <div class="RotateMoveLeft">
+                    <img src="../static/img/v4.jpg" class="img-fluid w-100" alt="Decentralized Voting System">
+                </div>
+            </div>
+            <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.3s">
+                <h2 class="mb-1 text-primary">About Us</h2>
+                <h1 class="display-5 mb-4">Empowering Democracy Through Blockchain Technology</h1>
+                <p class="mb-4">
+                    Our project introduces a secure and transparent online voting platform powered by Ethereum blockchain. Designed to eliminate vote tampering, ensure transparency, and support remote accessibility, the system leverages decentralization and biometric authentication to revolutionize the election process.
+                </p>
+                <p class="mb-4">
+                    By integrating face and fingerprint recognition with voter ID verification, we ensure only legitimate voters participate—and only once. Every vote is securely logged on the blockchain, making the system tamper-proof and audit-ready. This digital approach democratizes elections, especially for the elderly, disabled, or remotely located individuals.
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- About End -->
+
+
+<!-- Feature Start -->
+<div class="container-fluid feature overflow-hidden py-5">
+    <div class="container py-5">
+        <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 900px;">
+            <h4 class="text-primary">Key Features</h4>
+            <h1 class="display-5 mb-4">Secure and Transparent Voting Using Blockchain & Face Recognition</h1>
+            <p class="mb-0">Our decentralized voting platform leverages Ethereum blockchain and face recognition via OpenCV to ensure voter authenticity, prevent vote tampering, and simplify the voting process for citizens from any location.</p>
+        </div>
+        <div class="row g-4 justify-content-center text-center mb-5">
+            <div class="col-md-6 col-lg-4 col-xl-3 wow fadeInUp" data-wow-delay="0.1s">
+                <div class="text-center p-4">
+                    <div class="d-inline-block rounded bg-light p-4 mb-4"><i class="fas fa-camera fa-5x text-secondary"></i></div>
+                    <div class="feature-content">
+                        <a href="#" class="h4">Face Recognition <i class="fa fa-long-arrow-alt-right"></i></a>
+                        <p class="mt-4 mb-0">OpenCV-based face scanning ensures only registered users can cast a vote, eliminating identity fraud.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4 col-xl-3 wow fadeInUp" data-wow-delay="0.3s">
+                <div class="text-center p-4">
+                    <div class="d-inline-block rounded bg-light p-4 mb-4"><i class="fas fa-lock fa-5x text-secondary"></i></div>
+                    <div class="feature-content">
+                        <a href="#" class="h4">Blockchain Integrity <i class="fa fa-long-arrow-alt-right"></i></a>
+                        <p class="mt-4 mb-0">Votes are securely recorded on the Ethereum blockchain, making them immutable and transparent.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4 col-xl-3 wow fadeInUp" data-wow-delay="0.5s">
+                <div class="text-center rounded p-4">
+                    <div class="d-inline-block rounded bg-light p-4 mb-4"><i class="fas fa-globe fa-5x text-secondary"></i></div>
+                    <div class="feature-content">
+                        <a href="#" class="h4">Remote Voting <i class="fa fa-long-arrow-alt-right"></i></a>
+                        <p class="mt-4 mb-0">Users can vote from anywhere using a web browser, ensuring participation even from remote or rural areas.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4 col-xl-3 wow fadeInUp" data-wow-delay="0.7s">
+                <div class="text-center rounded p-4">
+                    <div class="d-inline-block rounded bg-light p-4 mb-4"><i class="fas fa-poll fa-5x text-secondary"></i></div>
+                    <div class="feature-content">
+                        <a href="#" class="h4">Real-Time Results <i class="fa fa-long-arrow-alt-right"></i></a>
+                        <p class="mt-4 mb-0">Smart contracts automatically tally votes, delivering fast and accurate election results without manual intervention.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 wow fadeInUp" data-wow-delay="0.1s">
+                <div class="my-3">
+                    <a href="#blog" class="btn btn-primary d-inline rounded-pill px-5 py-3">Explore More...</a>
+                </div>
+            </div>
+        </div>
+        <div class="row g-5 pt-5" style="margin-top: 6rem;">
+            <div class="col-lg-6 wow fadeInLeft" data-wow-delay="0.1s">
+                <div class="feature-img RotateMoveLeft h-100" style="object-fit: cover;">
+                    <img src="../static/img/v5.png" class="img-fluid w-100 h-100" alt="Face Recognition Voting System">
+                </div>
+            </div>
+            <div class="col-lg-6 wow fadeInRight" data-wow-delay="0.1s">
+                <h4 class="text-primary">Why It Matters</h4>
+                <h1 class="display-5 mb-4">Bringing Fair and Transparent Elections to Every Voter</h1>
+                <p class="mb-4">This system empowers eligible voters to participate in elections securely from any location. By utilizing face recognition and blockchain, it eliminates fraud, ensures transparency, and simplifies election management while protecting the integrity of every single vote.</p>
+                <div class="row g-4">
+                    <div class="col-6">
+                        <div class="d-flex">
+                            <i class="fas fa-user-check fa-4x text-secondary"></i>
+                            <div class="d-flex flex-column ms-3">
+                                <h2 class="mb-0 fw-bold">100%</h2>
+                                <small class="text-dark">Verified Voter Participation</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="d-flex">
+                            <i class="fas fa-vote-yea fa-4x text-secondary"></i>
+                            <div class="d-flex flex-column ms-3">
+                                <h2 class="mb-0 fw-bold">0%</h2>
+                                <small class="text-dark">Chance of Double Voting</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Feature End -->
+
+
+
+       <!-- Blog Start -->
+<div class="container-fluid blog py-5" id="blog">
+    <div class="container py-5">
+        <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 900px;">
+            <h4 class="text-primary">Our Blog</h4>
+            <h1 class="display-5 mb-4">Stay Informed on Blockchain Voting and Digital Democracy</h1>
+            <p class="mb-0">Explore how decentralized technologies like blockchain and biometric verification are reshaping modern elections. Dive into insights on trust, transparency, and security in digital voting systems.</p>
+        </div>
+        <div class="row g-4 justify-content-center">
+            <div class="col-md-6 col-lg-4 col-xl-3 wow fadeInUp" data-wow-delay="0.1s">
+                <div class="blog-item">
+                    <div class="blog-img">
+                        <img src="../static/img/blog-1.png" class="img-fluid w-100" alt="Blockchain Voting Benefits">
+                        <div class="blog-info">
+                            <span><i class="fa fa-clock"></i> Jan 02, 2025</span>
+                            <div class="d-flex">
+                                <span class="me-3"> 9 <i class="fa fa-heart"></i></span>
+                                <a href="#" class="text-white">4 <i class="fa fa-comment"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="blog-content text-dark border p-4 d-flex flex-column">
+                        <h5 class="mb-4">5 Reasons Why Blockchain Is Perfect for Voting</h5>
+                        <p class="mb-4">Blockchain ensures transparency, immutability, and security—three pillars crucial for free and fair elections in a digital world.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4 col-xl-3 wow fadeInUp" data-wow-delay="0.3s">
+                <div class="blog-item">
+                    <div class="blog-img">
+                        <img src="../static/img/blog-2.png" class="img-fluid w-100" alt="Biometric Verification in Voting">
+                        <div class="blog-info">
+                            <span><i class="fa fa-clock"></i> Jan 15, 2025</span>
+                            <div class="d-flex">
+                                <span class="me-3"> 7 <i class="fa fa-heart"></i></span>
+                                <a href="#" class="text-white">3 <i class="fa fa-comment"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="blog-content text-dark border p-4 d-flex flex-column">
+                        <h5 class="mb-4">Biometrics: The Key to Voter Authentication</h5>
+                        <p class="mb-4">Learn how facial and fingerprint verification drastically reduces voter fraud and ensures each vote is tied to a real identity.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4 col-xl-3 wow fadeInUp" data-wow-delay="0.5s">
+                <div class="blog-item">
+                    <div class="blog-img">
+                        <img src="../static/img/blog-3.png" class="img-fluid w-100" alt="Smart Contract Voting">
+                        <div class="blog-info">
+                            <span><i class="fa fa-clock"></i> Feb 01, 2025</span>
+                            <div class="d-flex">
+                                <span class="me-3"> 10 <i class="fa fa-heart"></i></span>
+                                <a href="#" class="text-white">2 <i class="fa fa-comment"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="blog-content text-dark border p-4 d-flex flex-column">
+                        <h5 class="mb-4">Smart Contracts: Automating the Electoral Process</h5>
+                        <p class="mb-4">Explore how smart contracts in Ethereum automate vote tallying, eliminate tampering, and provide transparent audit trails.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4 col-xl-3 wow fadeInUp" data-wow-delay="0.7s">
+                <div class="blog-item">
+                    <div class="blog-img">
+                        <img src="../static/img/blog-4.png" class="img-fluid w-100" alt="Decentralized Voting Trends">
+                        <div class="blog-info">
+                            <span><i class="fa fa-clock"></i> Feb 15, 2025</span>
+                            <div class="d-flex">
+                                <span class="me-3"> 8 <i class="fa fa-heart"></i></span>
+                                <a href="#" class="text-white">1 <i class="fa fa-comment"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="blog-content text-dark border p-4 d-flex flex-column">
+                        <h5 class="mb-4">The Future of Decentralized Voting</h5>
+                        <p class="mb-4">Dive into upcoming trends, policy challenges, and global experiments in decentralized online voting systems.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Blog End -->
+
+
+      
+        
+        <!-- Copyright Start -->
+        <div class="container-fluid copyright py-4">
+            <div class="container text-center">
+                <div class="row justify-content-center">
+                    <div class="col-12">
+                        <span class="text-white">
+                            <a href="#"><i class="fas fa-copyright text-light me-2"></i>Decentralized Voting System</a>, All rights reserved.
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Copyright End -->
+
+
+
+        <!-- Back to Top -->
+        <a href="#" class="btn btn-primary btn-lg-square back-to-top"><i class="fa fa-arrow-up"></i></a>   
+
+        
+    <!-- JavaScript Libraries -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../static/lib/wow/wow.min.js"></script>
+    <script src="../static/lib/easing/easing.min.js"></script>
+    <script src="../static/lib/waypoints/waypoints.min.js"></script>
+    <script src="../static/lib/counterup/counterup.min.js"></script>
+    <script src="../static/lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="../static/lib/lightbox/js/lightbox.min.js"></script>
+    
+
+    <!-- Template Javascript -->
+    <script src="../static/js/main.js"></script>
+    </body>
+
+</html>
